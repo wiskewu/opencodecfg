@@ -1,18 +1,19 @@
 ---
 name: skill-creator
-description: Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations.
+description: Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends AI agent capabilities with specialized knowledge, workflows, or tool integrations.
 license: Complete terms in LICENSE.txt
+compatibility: opencode
 ---
 
 # Skill Creator
 
-This skill provides guidance for creating effective skills.
+This skill provides guidance for creating effective skills that are compatible with OpenCode.
 
 ## About Skills
 
-Skills are modular, self-contained packages that extend Claude's capabilities by providing
+Skills are modular, self-contained packages that extend AI agent capabilities by providing
 specialized knowledge, workflows, and tools. Think of them as "onboarding guides" for specific
-domains or tasks—they transform Claude from a general-purpose agent into a specialized agent
+domains or tasks—they transform AI agents from general-purpose assistants into specialized agents
 equipped with procedural knowledge that no model can fully possess.
 
 ### What Skills Provide
@@ -65,7 +66,12 @@ skill-name/
 
 Every SKILL.md consists of:
 
-- **Frontmatter** (YAML): Contains `name` and `description` fields. These are the only fields that Claude reads to determine when the skill gets used, thus it is very important to be clear and comprehensive in describing what the skill is, and when it should be used.
+- **Frontmatter** (YAML): Contains required fields (`name`, `description`) and optional fields (`license`, `compatibility`, `metadata`). These fields help AI agents determine when the skill gets used, thus it is very important to be clear and comprehensive in describing what the skill is, and when it should be used.
+  - `name` (required): Skill identifier, 1-64 characters, lowercase alphanumeric with single hyphens (e.g., `my-skill`)
+  - `description` (required): 1-1024 characters describing what the skill does and when to use it
+  - `license` (optional): License information for the skill
+  - `compatibility` (optional): Specifies compatibility (e.g., `opencode`, `claude`)
+  - `metadata` (optional): String-to-string map for additional metadata
 - **Body** (Markdown): Instructions and guidance for using the skill. Only loaded AFTER the skill triggers (if at all).
 
 #### Bundled Resources (optional)
@@ -270,11 +276,17 @@ scripts/init_skill.py <skill-name> --path <output-directory>
 The script:
 
 - Creates the skill directory at the specified path
-- Generates a SKILL.md template with proper frontmatter and TODO placeholders
+- Generates a SKILL.md template with proper frontmatter (including OpenCode-compatible fields) and TODO placeholders
 - Creates example resource directories: `scripts/`, `references/`, and `assets/`
 - Adds example files in each directory that can be customized or deleted
 
 After initialization, customize or remove the generated SKILL.md and example files as needed.
+
+**For OpenCode:** After creating the skill, place it in:
+- Project: `.opencode/skill/<skill-name>/`
+- Global: `~/.config/opencode/skill/<skill-name>/`
+
+OpenCode will automatically discover and make the skill available to agents.
 
 ### Step 4: Edit the Skill
 
@@ -303,15 +315,24 @@ Any example files and directories not needed for the skill should be deleted. Th
 
 ##### Frontmatter
 
-Write the YAML frontmatter with `name` and `description`:
+Write the YAML frontmatter with required fields:
 
-- `name`: The skill name
-- `description`: This is the primary triggering mechanism for your skill, and helps Claude understand when to use the skill.
+- `name`: The skill identifier (1-64 chars, lowercase alphanumeric with hyphens)
+- `description`: This is the primary triggering mechanism for your skill, and helps AI agents understand when to use the skill.
   - Include both what the Skill does and specific triggers/contexts for when to use it.
-  - Include all "when to use" information here - Not in the body. The body is only loaded after triggering, so "When to Use This Skill" sections in the body are not helpful to Claude.
-  - Example description for a `docx` skill: "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. Use when Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks"
+  - Include all "when to use" information here - Not in the body. The body is only loaded after triggering, so "When to Use This Skill" sections in the body are not helpful.
+  - Example description for a `docx` skill: "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. Use when AI needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks"
 
-Do not include any other fields in YAML frontmatter.
+Optional fields:
+- `license`: License information for the skill
+- `compatibility`: Compatibility identifier (e.g., `opencode`, `claude`)
+- `metadata`: String-to-string map for additional metadata
+
+**Important for OpenCode:** Skills are auto-discovered from:
+- Project: `.opencode/skill/<name>/SKILL.md`
+- Global: `~/.config/opencode/skill/<name>/SKILL.md`
+- Claude compatible: `.claude/skills/<name>/SKILL.md` (auto-detected)
+- Claude compatible global: `~/.claude/skills/<name>/SKILL.md` (auto-detected)
 
 ##### Body
 
@@ -319,7 +340,7 @@ Write instructions for using the skill and its bundled resources.
 
 ### Step 5: Packaging a Skill
 
-Once development of the skill is complete, it must be packaged into a distributable .skill file that gets shared with the user. The packaging process automatically validates the skill first to ensure it meets all requirements:
+Once development of the skill is complete, you can optionally package it into a distributable .skill file that gets shared with the user. The packaging process automatically validates the skill first to ensure it meets all requirements:
 
 ```bash
 scripts/package_skill.py <path/to/skill-folder>
@@ -343,6 +364,12 @@ The packaging script will:
 2. **Package** the skill if validation passes, creating a .skill file named after the skill (e.g., `my-skill.skill`) that includes all files and maintains the proper directory structure for distribution. The .skill file is a zip file with a .skill extension.
 
 If validation fails, the script will report the errors and exit without creating a package. Fix any validation errors and run the packaging command again.
+
+**For OpenCode:** Packaging is optional. You can also directly place the skill directory in:
+- Project: `.opencode/skill/<skill-name>/`
+- Global: `~/.config/opencode/skill/<skill-name>/`
+
+OpenCode will automatically discover the skill without requiring packaging.
 
 ### Step 6: Iterate
 

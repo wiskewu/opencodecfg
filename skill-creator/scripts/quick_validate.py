@@ -39,7 +39,7 @@ def validate_skill(skill_path):
         return False, f"Invalid YAML in frontmatter: {e}"
 
     # Define allowed properties
-    ALLOWED_PROPERTIES = {'name', 'description', 'license', 'allowed-tools', 'metadata'}
+    ALLOWED_PROPERTIES = {'name', 'description', 'license', 'compatibility', 'metadata'}
 
     # Check for unexpected properties (excluding nested keys under metadata)
     unexpected_keys = set(frontmatter.keys()) - ALLOWED_PROPERTIES
@@ -82,6 +82,27 @@ def validate_skill(skill_path):
         # Check description length (max 1024 characters per spec)
         if len(description) > 1024:
             return False, f"Description is too long ({len(description)} characters). Maximum is 1024 characters."
+
+    # Validate compatibility field (optional)
+    compatibility = frontmatter.get('compatibility')
+    if compatibility is not None:
+        if not isinstance(compatibility, str):
+            return False, f"Compatibility must be a string, got {type(compatibility).__name__}"
+        compatibility = compatibility.strip()
+        if compatibility and not re.match(r'^[a-z0-9-]+$', compatibility):
+            return False, f"Compatibility '{compatibility}' should be lowercase alphanumeric with hyphens only"
+
+    # Validate metadata field (optional)
+    metadata = frontmatter.get('metadata')
+    if metadata is not None:
+        if not isinstance(metadata, dict):
+            return False, f"Metadata must be a dictionary, got {type(metadata).__name__}"
+        # Check all keys and values are strings
+        for key, value in metadata.items():
+            if not isinstance(key, str):
+                return False, f"Metadata key '{key}' must be a string, got {type(key).__name__}"
+            if not isinstance(value, str):
+                return False, f"Metadata value for key '{key}' must be a string, got {type(value).__name__}"
 
     return True, "Skill is valid!"
 
