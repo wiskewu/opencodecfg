@@ -18,8 +18,12 @@ def validate_skill(skill_path):
     if not skill_md.exists():
         return False, "SKILL.md not found"
 
-    # Read and validate frontmatter
-    content = skill_md.read_text()
+    # Read and validate frontmatter (UTF-8 encoding)
+    try:
+        content = skill_md.read_text(encoding='utf-8')
+    except UnicodeDecodeError as e:
+        return False, f"Failed to read SKILL.md: encoding error. Ensure file is UTF-8: {e}"
+
     if not content.startswith('---'):
         return False, "No YAML frontmatter found"
 
