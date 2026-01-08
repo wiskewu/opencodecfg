@@ -1,5 +1,17 @@
-# 来源
+# SKILLS来源
 
 - [skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator)
 - [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/ui-ux-pro-max)
 - [smart-docs](https://github.com/sopaco/deepwiki-rs/tree/main/skills/smart-docs)
+
+## 使用
+
+依次拷贝下述文件或目录至`~/.config/opencode/`或工作项目下，合理进行合并或者替换。
+
+```txt
+opencode.jsonc
+.opencode/oh-my-opencode.json
+.opencode/skill/*
+.opencode/command/*
+.opencode/agent/*
+```
