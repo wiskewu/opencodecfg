@@ -1,5 +1,7 @@
 # Skill Creator - OpenCode 兼容版
 
+源代码来源：<https://github.com/anthropics/skills/tree/main/skills/skill-creator>
+
 帮助您创建和管理与 OpenCode 兼容的 SKILL 工具集。
 
 ## 简介
