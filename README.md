@@ -5,6 +5,7 @@
 - [smart-docs](https://github.com/sopaco/deepwiki-rs/tree/main/skills/smart-docs)
 - [docs-seeker](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/docs-seeker)
 - [document-skills](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/document-skills)
+- [mermaidjs-v11](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/mermaidjs-v11)
 
 ## 使用
 
