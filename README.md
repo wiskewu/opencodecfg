@@ -20,3 +20,23 @@ opencode.jsonc
 .opencode/command/*
 .opencode/agent/*
 ```
+
+### 命令行
+
+#### 在PowerShell中使用
+
+```powershell
+$env:OPENCODE_CONFIG="E:/AI-projects/opencodecfg/opencode.jsonc"; $env:OPENCODE_CONFIG_DIR="E:/AI-projects/opencodecfg/ocfg"; opencode
+```
+
+#### 在Cmd中使用
+
+```cmd
+set OPENCODE_CONFIG="E:\AI-projects\opencodecfg\opencode.jsonc"&& set OPENCODE_CONFIG_DIR="E:\AI-projects\opencodecfg\ocfg" && opencode
+```
+
+#### 在Bash中使用
+
+```bash
+
+```
