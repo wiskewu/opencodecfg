@@ -6,6 +6,7 @@
 - [docs-seeker](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/docs-seeker)
 - [document-skills](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/document-skills)
 - [mermaidjs-v11](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/mermaidjs-v11)
+- [problem-solving](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/problem-solving)
 
 ## 使用
 
