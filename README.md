@@ -38,5 +38,6 @@ set OPENCODE_CONFIG="E:\AI-projects\opencodecfg\opencode.jsonc"&& set OPENCODE_C
 #### 在Bash中使用
 
 ```bash
-
+$env:OPENCODE_CONFIG="E:/AI-projects/opencodecfg/opencode.jsonc"; $env:OPENCODE_CONFIG_DIR="E:/AI-projects/opencodecfg/ocfg";
+bun -e "console.log('Node.js process.env.OPENCODE_CONFIG_DIR:', process.env.OPENCODE_CONFIG_DIR, process.env.OPENCODE_CONFIG)"
 ```
