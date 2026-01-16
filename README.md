@@ -41,3 +41,12 @@ set OPENCODE_CONFIG="E:\AI-projects\opencodecfg\opencode.jsonc"&& set OPENCODE_C
 $env:OPENCODE_CONFIG="E:/AI-projects/opencodecfg/opencode.jsonc"; $env:OPENCODE_CONFIG_DIR="E:/AI-projects/opencodecfg/ocfg";
 bun -e "console.log('Node.js process.env.OPENCODE_CONFIG_DIR:', process.env.OPENCODE_CONFIG_DIR, process.env.OPENCODE_CONFIG)"
 ```
+
+#### 注意
+
+在使用`oh-my-opencode`插件时，会导致自定义的配置目录`OPENCODE_CONFIG_DIR`失效，无法识别到该目录下的 skills。
+
+#### models
+
+- zai-coding-plan/glm-4.7
+- opencode/minimax-m2.1-free
