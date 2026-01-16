@@ -296,7 +296,7 @@ OpenCode 将自动发现并使技能对代理可用。
 根据技能的需要咨询这些有用的指南：
 
 - **多步骤流程**：有关顺序工作流程和条件逻辑，请参阅 references/workflows.md
-- **特定输出格式或质量标准**：有关模板和示例模式，请参阅 references/outputpatterns.md
+- **特定输出格式或质量标准**：有关模板和示例模式，请参阅 references/output-patterns.md
 
 这些文件包含有效技能设计的最佳实践。
 
