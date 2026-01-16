@@ -1,0 +1,11 @@
+{
+  "name": "opencodecfg",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "copy:dev-to-prod": "node scripts/copy-dev-to-prod.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
