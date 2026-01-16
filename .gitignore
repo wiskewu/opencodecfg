@@ -24,3 +24,5 @@ integration-test*/
 example-*/
 demo-*/
 final-test*/
+
+prod/
