@@ -10,6 +10,7 @@
 - [repomix](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/repomix)
 - [d3-viz-js](https://github.com/chrisvoncsefalvay/claude-d3js-skill)
 - [remotion](https://github.com/remotion-dev/skills)
+- [zustand-5](https://github.com/prowler-cloud/prowler/blob/master/skills/zustand-5/SKILL.md)
 
 ## 使用
 
