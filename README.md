@@ -12,6 +12,7 @@
 - [remotion](https://github.com/remotion-dev/skills)
 - [zustand-5](https://github.com/prowler-cloud/prowler/blob/master/skills/zustand-5/SKILL.md)
 - [algorithmic-art](https://github.com/aiskillstore/marketplace/tree/main/skills/algorithmic-art)
+- [zod-validation-patterns](https://github.com/aiskillstore/marketplace/tree/main/skills/barnhardt-enterprises-inc/zod-validation-patterns)
 
 ## 使用
 
