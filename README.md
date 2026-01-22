@@ -13,6 +13,7 @@
 - [zustand-5](https://github.com/prowler-cloud/prowler/blob/master/skills/zustand-5/SKILL.md)
 - [algorithmic-art](https://github.com/aiskillstore/marketplace/tree/main/skills/algorithmic-art)
 - [zod-validation-patterns](https://github.com/aiskillstore/marketplace/tree/main/skills/barnhardt-enterprises-inc/zod-validation-patterns)
+- [react-19-patterns](https://github.com/aiskillstore/marketplace/tree/main/skills/barnhardt-enterprises-inc/react-19-patterns)
 
 ## 使用
 
