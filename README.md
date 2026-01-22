@@ -9,6 +9,7 @@
 - [problem-solving](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/problem-solving)
 - [repomix](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/repomix)
 - [d3-viz-js](https://github.com/chrisvoncsefalvay/claude-d3js-skill)
+- [remotion](https://github.com/remotion-dev/skills)
 
 ## 使用
 
