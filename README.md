@@ -14,6 +14,7 @@
 - [algorithmic-art](https://github.com/aiskillstore/marketplace/tree/main/skills/algorithmic-art)
 - [zod-validation-patterns](https://github.com/aiskillstore/marketplace/tree/main/skills/barnhardt-enterprises-inc/zod-validation-patterns)
 - [react-19-patterns](https://github.com/aiskillstore/marketplace/tree/main/skills/barnhardt-enterprises-inc/react-19-patterns)
+- [typescript-strict-guard](https://github.com/aiskillstore/marketplace/tree/main/skills/barnhardt-enterprises-inc/typescript-strict-guard)
 
 ## 使用
 
