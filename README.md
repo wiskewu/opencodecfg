@@ -11,6 +11,7 @@
 - [d3-viz-js](https://github.com/chrisvoncsefalvay/claude-d3js-skill)
 - [remotion](https://github.com/remotion-dev/skills)
 - [zustand-5](https://github.com/prowler-cloud/prowler/blob/master/skills/zustand-5/SKILL.md)
+- [algorithmic-art](https://github.com/aiskillstore/marketplace/tree/main/skills/algorithmic-art)
 
 ## 使用
 
