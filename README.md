@@ -19,6 +19,7 @@
 - [react-dev](https://github.com/softaworks/agent-toolkit/tree/main/skills/react-dev)
 - [react-useeffect](https://github.com/softaworks/agent-toolkit/tree/main/skills/react-useeffect)
 - konvajs: 根据[konvajs-docs](https://github.com/konvajs/site)生成
+- [infographic-creator](https://github.com/antvis/Infographic/blob/main/.skills/infographic-creator/SKILL.md)
 
 ## 使用
 
