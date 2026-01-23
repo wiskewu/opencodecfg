@@ -17,6 +17,7 @@
 - [typescript-strict-guard](https://github.com/aiskillstore/marketplace/tree/main/skills/barnhardt-enterprises-inc/typescript-strict-guard)
 - [excalidraw](https://github.com/ooiyeefei/ccc/tree/main/skills/excalidraw)
 - [react-dev](https://github.com/softaworks/agent-toolkit/tree/main/skills/react-dev)
+- [react-useeffect](https://github.com/softaworks/agent-toolkit/tree/main/skills/react-useeffect)
 - konvajs: 根据[konvajs-docs](https://github.com/konvajs/site)生成
 
 ## 使用
