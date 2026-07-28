@@ -46,14 +46,15 @@ $env:OPENCODE_CONFIG="E:/AI-projects/opencodecfg/opencode.jsonc"; $env:OPENCODE_
 #### 在Cmd中使用
 
 ```cmd
-set OPENCODE_CONFIG="E:\AI-projects\opencodecfg\opencode.jsonc"&& set OPENCODE_CONFIG_DIR="E:\AI-projects\opencodecfg\prod" && opencode
+set "OPENCODE_CONFIG=E:\AI-projects\opencodecfg\opencode.jsonc" && set "OPENCODE_CONFIG_DIR=E:\AI-projects\opencodecfg\prod" && opencode
 ```
 
-#### 在Bash中使用
+#### 在Bash (Git Bash / WSL) 中使用
 
 ```bash
-$env:OPENCODE_CONFIG="E:/AI-projects/opencodecfg/opencode.jsonc"; $env:OPENCODE_CONFIG_DIR="E:/AI-projects/opencodecfg/prod";
-bun -e "console.log('Node.js process.env.OPENCODE_CONFIG_DIR:', process.env.OPENCODE_CONFIG_DIR, process.env.OPENCODE_CONFIG)"
+export OPENCODE_CONFIG="E:/AI-projects/opencodecfg/opencode.jsonc"
+export OPENCODE_CONFIG_DIR="E:/AI-projects/opencodecfg/prod"
+opencode
 ```
 
 #### 注意
