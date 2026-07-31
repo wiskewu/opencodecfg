@@ -22,6 +22,7 @@
 - [infographic-creator](https://github.com/antvis/Infographic/blob/main/.skills/infographic-creator/SKILL.md)
 - [infographic-syntax-creator](https://github.com/antvis/Infographic/blob/main/.skills/infographic-syntax-creator/SKILL.md)
 - [productivity](https://github.com/mattpocock/skills/tree/main/skills/productivity)
+- [documentation-and-adrs](https://github.com/addyosmani/agent-skills/blob/main/skills/documentation-and-adrs/SKILL.md)
 
 ## 使用
 
