@@ -23,6 +23,7 @@
 - [infographic-syntax-creator](https://github.com/antvis/Infographic/blob/main/.skills/infographic-syntax-creator/SKILL.md)
 - [productivity](https://github.com/mattpocock/skills/tree/main/skills/productivity)
 - [documentation-and-adrs](https://github.com/addyosmani/agent-skills/blob/main/skills/documentation-and-adrs/SKILL.md)
+- [eli5](https://github.com/anthropics/claude-plugins-community/blob/main/eli5/skills/eli5/SKILL.md)
 
 ## 使用
 
