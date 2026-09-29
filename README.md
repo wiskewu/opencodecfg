@@ -25,6 +25,7 @@
 - [documentation-and-adrs](https://github.com/addyosmani/agent-skills/blob/main/skills/documentation-and-adrs/SKILL.md)
 - [eli5](https://github.com/anthropics/claude-plugins-community/blob/main/eli5/skills/eli5/SKILL.md)
 - [glab](https://github.com/gitlabhq/gitlabhq/blob/master/.claude/skills/glab/SKILL.md)
+- [archify](https://github.com/tt-a1i/archify/tree/main/archify)
 
 ## 使用
 
